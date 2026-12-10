@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+
+  --color-canvas: #F6F5F1;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #EFEDE7;
+  --color-border: #DDD9D0;
+  --color-border-strong: #C5C0B5;
+
+  --color-ink: #181A1F;
+  --color-ink-secondary: #4B525E;
+  --color-ink-muted: #69707D;
+
+  --color-accent: #0F4C5C;
+  --color-accent-hover: #0B3A46;
+  --color-accent-soft: #E9F1F3;
+
+  --color-stage: #121417;
+  --color-stage-surface: #1B1E23;
+  --color-stage-border: #2C313A;
+
+  --color-triage-red: #A61B1B;
+  --color-triage-red-bg: #FDF2F2;
+  --color-triage-red-border: #F2B8B5;
+  --color-triage-red-ink: #7F1D1D;
+
+  --color-triage-amber: #9A5B00;
+  --color-triage-amber-bg: #FEF9EC;
+  --color-triage-amber-border: #F0D08A;
+  --color-triage-amber-ink: #713F12;
+
+  --color-triage-green: #166534;
+  --color-triage-green-bg: #F0F9F4;
+  --color-triage-green-border: #B3DEC2;
+  --color-triage-green-ink: #14532D;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Print-specific layout for Research Triage Summary */
+@media print {
+  @page {
+    margin: 14mm;
+    size: A4 portrait;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
+
+.print-only {
+  display: none;
+}
