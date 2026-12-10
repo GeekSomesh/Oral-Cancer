@@ -534,7 +534,8 @@ Triage per source:
 | srilanka | 51.9% | 7.4% | 85.9% | 2.1% | 14.5% | 70.0% | 99.2% |
 
 Sri Lankan cancers (phone photos from screening clinics, closest to the intended use) score lower than the others
-(median 0.44), so more of them land in AMBER than RED (14 RED, 11 AMBER, 2 GREEN of 27). shivam has only 17 test
+(median 0.44), so a much larger share of them lands in AMBER instead of RED (14 RED, 11 AMBER, 2 GREEN of 27,
+against 102 RED, 17 AMBER, 2 GREEN of the 121 cancers from the other sources). shivam has only 17 test
 photos, so its figures are very uncertain.
 
 ![Per-source AUC](reports/figures/eval_per_source_auc.png)
@@ -812,8 +813,8 @@ section 5.6).
   says nothing about these lesions.
 * **Label noise.** zaidpy / shivam labels could only be checked where they overlap with a clinical dataset (125 wrong
   labels found there); more errors may remain.
-* **Phone photos from screening clinics** (Sri Lanka) score lower than other sources, so more of those cancers end up
-  AMBER rather than RED.
+* **Phone photos from screening clinics** (Sri Lanka) score lower than other sources: 11 of their 27 test cancers
+  were AMBER and only 14 RED, a much weaker result than for the other sources.
 * **Grad-CAM** maps mostly sit on the lesion, but teeth and the mouth opening sometimes contribute.
 * **The cut-offs** were set on development data; a deployment needs re-calibration on photos from the target setting.
 * **GREEN never means healthy or cancer-free.**
