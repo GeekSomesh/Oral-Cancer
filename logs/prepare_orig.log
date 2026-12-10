@@ -1,0 +1,34 @@
+Scanned 1831 files in 4.4s
+source     category  
+shivam     cancer         87
+           non-cancer     44
+zaidpy_v1  cancer        500
+           non cancer    250
+zaidpy_v2  cancer        500
+           non cancer    450
+dtype: int64
+hash/quality/SIFT:   0%|          | 0/1831 [00:00<?, ?it/s]hash/quality/SIFT:   5%|5         | 97/1831 [00:10<02:59,  9.64it/s]hash/quality/SIFT:  11%|#1        | 205/1831 [00:20<02:37, 10.31it/s]hash/quality/SIFT:  17%|#7        | 313/1831 [00:32<02:42,  9.33it/s]hash/quality/SIFT:  17%|#7        | 313/1831 [00:50<02:42,  9.33it/s]hash/quality/SIFT:  22%|##1       | 395/1831 [00:50<03:27,  6.93it/s]hash/quality/SIFT:  25%|##4       | 451/1831 [01:00<03:31,  6.54it/s]hash/quality/SIFT:  31%|###       | 563/1831 [01:10<02:40,  7.89it/s]hash/quality/SIFT:  37%|###6      | 675/1831 [01:26<02:32,  7.59it/s]hash/quality/SIFT:  37%|###6      | 675/1831 [01:40<02:32,  7.59it/s]hash/quality/SIFT:  40%|####      | 736/1831 [01:40<02:47,  6.53it/s]hash/quality/SIFT:  44%|####3     | 804/1831 [01:50<02:35,  6.59it/s]hash/quality/SIFT:  51%|#####     | 929/1831 [02:00<01:50,  8.16it/s]hash/quality/SIFT:  58%|#####7    | 1054/1831 [02:14<01:31,  8.48it/s]hash/quality/SIFT:  63%|######2   | 1145/1831 [02:30<01:31,  7.50it/s]hash/quality/SIFT:  63%|######2   | 1145/1831 [02:40<01:31,  7.50it/s]hash/quality/SIFT:  67%|######6   | 1226/1831 [02:40<01:19,  7.57it/s]hash/quality/SIFT:  74%|#######4  | 1355/1831 [02:50<00:53,  8.94it/s]hash/quality/SIFT:  74%|#######4  | 1355/1831 [03:10<00:53,  8.94it/s]hash/quality/SIFT:  80%|########  | 1471/1831 [03:10<00:47,  7.65it/s]hash/quality/SIFT:  84%|########3 | 1533/1831 [03:20<00:40,  7.31it/s]hash/quality/SIFT:  87%|########7 | 1595/1831 [03:30<00:34,  6.94it/s]hash/quality/SIFT:  92%|#########1| 1677/1831 [03:40<00:21,  7.26it/s]hash/quality/SIFT:  96%|#########6| 1759/1831 [03:56<00:11,  6.53it/s]hash/quality/SIFT: 100%|#########9| 1829/1831 [04:06<00:00,  6.59it/s]hash/quality/SIFT: 100%|##########| 1831/1831 [04:06<00:00,  7.42it/s]
+Computing DINOv2 embeddings ...
+1831 files -> 983 duplicate groups; edges by method: {'phash': 1105, 'md5': 728, 'sift': 67, 'embedding': 17}
+Unique photographs: 983 | label-conflict groups removed: 7
+cache:   0%|          | 0/976 [00:00<?, ?it/s]cache:  56%|#####5    | 543/976 [00:10<00:08, 53.95it/s]cache: 100%|##########| 976/976 [00:26<00:00, 36.79it/s]
+cache: 0it [00:00, ?it/s]cache: 0it [00:00, ?it/s]
+
+Final binary dataset:
+label         0    1  All
+split fold               
+dev   0      69   86  155
+      1      69   89  158
+      2      74   86  160
+      3      67   88  155
+      4      72   85  157
+test  -1     84  107  191
+All         435  541  976
+split      dev      test    
+label        0    1    0   1
+source                      
+shivam      26    6    6   1
+zaidpy_v1  169  356   39  88
+zaidpy_v2  156   72   39  18
+OPMD photographs kept aside: 0
+Done in 354s

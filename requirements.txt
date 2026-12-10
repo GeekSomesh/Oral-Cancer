@@ -1,0 +1,21 @@
+# Tested with Python 3.11 on Windows 11, NVIDIA RTX 3050 (6 GB), CUDA 13.2.
+# Install PyTorch first with the command for your CUDA version from https://pytorch.org/get-started/locally/
+torch==2.12.0
+torchvision==0.27.0
+timm==1.0.32
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.6.1
+scipy==1.15.3
+pillow==12.2.0
+opencv-python-headless==5.1.0.95
+scikit-image==0.26.0
+matplotlib==3.10.9
+seaborn==0.13.2
+tqdm==4.67.3
+# notebooks
+nbformat==5.10.4
+nbconvert==7.17.1
+ipykernel==7.2.0
+# only needed to download the datasets
+kaggle==2.2.5

@@ -1,0 +1,10 @@
+[02:38] training queue finished
+[02:38] selecting ensemble from: convnext_tiny_full224 convnext_tiny_full224e10 resnet50_full224 effnetv2_s_full224 convnext_tiny_full384
+[02:38] best OOF AUC 0.9537; selected OOF AUC 0.9534 (3 models)
+[02:38] selected: convnext_tiny_full224e10 effnetv2_s_full224 convnext_tiny_full384
+[02:38] calibrating
+[02:38] ablation report
+[02:38] evaluating on the held-out test split (one time)
+[03:19] TEST ROC-AUC 0.9765 [0.9660229936569222, 0.9855351971869829] | PR-AUC 0.9353 | acc@0.5 0.9263 | sens@0.5 0.7635 | spec@0.5 0.9755
+[03:19] building and executing notebooks/02_Model_Training_and_Evaluation.ipynb
+[03:20] post done

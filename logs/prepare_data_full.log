@@ -1,0 +1,55 @@
+Scanned 5823 files in 31.8s
+source         category         
+chandrashekar  benign_lesions        165
+               malignant_lesions     158
+photomoci      aphthous              193
+               neoplastic            219
+               traumatic             257
+shivam         cancer                 87
+               non-cancer             44
+srilanka       benign                736
+               healthy               727
+               opmd                 1408
+               oral cancer           129
+zaidpy_v1      cancer                500
+               non cancer            250
+zaidpy_v2      cancer                500
+               non cancer            450
+dtype: int64
+Using cached per-file features (features.pkl)
+Excluded 1 unreadable / corrupted file(s):
+   data/raw/srilanka_oral_cavity/Images/Images/N-260-01.jpg: OSError: image file is truncated (30 bytes not processed)
+5822 files -> 4628 duplicate groups; edges by method: {'phash': 1693, 'md5': 1067, 'sift': 67, 'embedding': 18} | look-alike pairs (same patient, or standardized clinical set) kept as separate photos: 28765
+Unique photographs: 4628 | label-conflict groups removed: 4
+Web copies whose label disagreed with the clinical source (clinical label used): 202 files, 125 photographs
+source     category
+zaidpy_v1  cancer      130
+zaidpy_v2  cancer       72
+Name: files, dtype: int64
+Split groups: 2296 | largest: [38, 36, 18, 15, 14]
+Test fold chosen by class x source balance (chi-square distance 1.2)
+cache:   0%|          | 0/3218 [00:00<?, ?it/s]cache: 100%|##########| 3218/3218 [00:00<00:00, 21358.43it/s]
+cache:   0%|          | 0/1406 [00:00<?, ?it/s]cache: 100%|##########| 1406/1406 [00:00<00:00, 16957.11it/s]
+
+Final binary dataset:
+label          0    1   All
+split fold                 
+dev   0      391  121   512
+      1      441  125   566
+      2      379  119   498
+      3      371  124   495
+      4      380  129   509
+test  -1     490  148   638
+All         2452  766  3218
+split           dev      test    
+label             0    1    0   1
+source                           
+chandrashekar   125  121   31  29
+photomoci       347  174   88  40
+shivam           33   50    7  10
+srilanka       1160  102  291  27
+zaidpy_v1       141   97   33  26
+zaidpy_v2       156   74   40  16
+OPMD photographs kept aside: 1406
+Done in 97s
+prepare exit 0

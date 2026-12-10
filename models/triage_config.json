@@ -1,0 +1,95 @@
+{
+  "models": [
+    {
+      "name": "convnext_tiny_full224e10",
+      "arch": "convnext_tiny",
+      "timm_id": "convnext_tiny.fb_in22k_ft_in1k",
+      "img_size": 224,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "effnetv2_s_full224",
+      "arch": "effnetv2_s",
+      "timm_id": "tf_efficientnetv2_s.in21k_ft_in1k",
+      "img_size": 224,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "convnext_tiny_full384",
+      "arch": "convnext_tiny",
+      "timm_id": "convnext_tiny.fb_in22k_ft_in1k",
+      "img_size": 384,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "tta_hflip": true,
+  "calibration": {
+    "method": "platt",
+    "a": 0.8384077328661852,
+    "b": -0.07373094379358751
+  },
+  "thresholds": {
+    "t_green": 0.05220349698381552,
+    "t_red": 0.41782514482492417,
+    "target_sensitivity": 0.95,
+    "target_specificity": 0.95
+  },
+  "ood": {
+    "method": "dinov2_knn_cosine",
+    "k": 5,
+    "min_mean_similarity": 0.6696361899375916,
+    "reference": "ood_reference_embeddings.npy",
+    "percentile": 1.0
+  },
+  "quality": {
+    "min_side_px": 128,
+    "min_brightness": 40.0,
+    "max_brightness": 225.0,
+    "max_dark_frac": 0.6,
+    "max_bright_frac": 0.35,
+    "min_contrast": 18.0,
+    "min_sharpness": 35.0,
+    "min_colorfulness": 8.0
+  },
+  "triage": {
+    "RED": {
+      "research_meaning": "Malignant-like pattern / referral flag",
+      "required_response": "Clinical assessment; not a confirmed cancer diagnosis."
+    },
+    "AMBER": {
+      "research_meaning": "Poor image or uncertain output",
+      "required_response": "Recapture or request expert review."
+    },
+    "GREEN": {
+      "research_meaning": "Lower model score on an accepted image",
+      "required_response": "Does not mean healthy or cancer-free."
+    }
+  },
+  "oof_summary": {
+    "n": 2580,
+    "auc": 0.9533927799715634,
+    "red_given_cancer": 0.7831715210355987,
+    "green_given_cancer": 0.04854368932038835,
+    "red_given_noncancer": 0.04994903160040775,
+    "green_given_noncancer": 0.7696228338430173,
+    "amber_rate": 0.17751937984496124
+  }
+}

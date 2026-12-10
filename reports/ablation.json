@@ -1,0 +1,37 @@
+{
+  "full": "convnext_tiny_full224",
+  "brief": "convnext_tiny_brief224",
+  "table": [
+    {
+      "test subset": "all test photos",
+      "n": 638,
+      "cancer": 148,
+      "AUC trained on all data": 0.9668160507446222,
+      "AUC trained on brief datasets only": 0.8988554881412023,
+      "difference": 0.06796056260341987,
+      "95% CI of difference": "[+0.047, +0.092]",
+      "bootstrap P(diff <= 0)": 0.0
+    },
+    {
+      "test subset": "photos from the brief datasets (zaidpy, shivam)",
+      "n": 189,
+      "cancer": 80,
+      "AUC trained on all data": 0.9724770642201835,
+      "AUC trained on brief datasets only": 0.9798165137614679,
+      "difference": -0.007339449541284404,
+      "95% CI of difference": "[-0.027, +0.010]",
+      "bootstrap P(diff <= 0)": 0.7975
+    },
+    {
+      "test subset": "photos only in the clinical sources",
+      "n": 449,
+      "cancer": 68,
+      "AUC trained on all data": 0.9615176779373167,
+      "AUC trained on brief datasets only": 0.8739964489732901,
+      "difference": 0.08752122896402659,
+      "95% CI of difference": "[+0.052, +0.127]",
+      "bootstrap P(diff <= 0)": 0.0
+    }
+  ],
+  "note": "Same architecture and training recipe; 'convnext_tiny_full224' was trained on the full multi-source dev split, 'convnext_tiny_brief224' only on its photos that come from the two datasets of the project brief. Both are the mean logit of their 5 fold models on the same held-out test photos (horizontal-flip TTA)."
+}

@@ -1,0 +1,18 @@
+# Datasets: not part of the repository (about 10 GB; see README.md, section 3 and 10)
+data/
+
+# Local Python environment: it is tied to this PC's Python install and does not run elsewhere.
+# Recreate it from requirements.txt (see README.md).
+.venv/
+
+# Local helper script that depends on files outside the project
+logs/run_post.sh
+
+# Auto-generated caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Windows clutter
+Thumbs.db
+desktop.ini

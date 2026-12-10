@@ -1,0 +1,13 @@
+[00:34] start convnext_tiny_full224
+=== convnext_tiny_full224: OOF AUC 0.9399 | acc 0.9078 | sens 0.769 | spec 0.952 | mean fold AUC 0.9415 | 21.9 min
+[00:56] start convnext_tiny_brief224
+=== convnext_tiny_brief224: OOF AUC 0.9677 | acc 0.9179 | sens 0.903 | spec 0.929 | mean fold AUC 0.9691 | 9.8 min
+[01:06] start resnet50_full224
+=== resnet50_full224: OOF AUC 0.9244 | acc 0.8891 | sens 0.752 | spec 0.932 | mean fold AUC 0.9249 | 15.7 min
+[01:22] start effnetv2_s_full224
+=== effnetv2_s_full224: OOF AUC 0.9328 | acc 0.9120 | sens 0.735 | spec 0.968 | mean fold AUC 0.9332 | 18.8 min
+[01:41] start convnext_tiny_full224e10
+=== convnext_tiny_full224e10: OOF AUC 0.9444 | acc 0.8996 | sens 0.780 | spec 0.937 | mean fold AUC 0.9453 | 16.1 min
+[01:57] start convnext_tiny_full384
+=== convnext_tiny_full384: OOF AUC 0.9432 | acc 0.9066 | sens 0.778 | spec 0.947 | mean fold AUC 0.9432 | 40.5 min
+[02:38] queue done

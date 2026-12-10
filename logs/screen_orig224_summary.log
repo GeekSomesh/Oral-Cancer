@@ -1,0 +1,5 @@
+=== effnet_b0_orig224: OOF AUC 0.9597 | acc 0.8994 | sens 0.894 | spec 0.906 | mean fold AUC 0.9609 | 14.6 min
+=== convnext_tiny_orig224: OOF AUC 0.9728 | acc 0.9197 | sens 0.906 | spec 0.937 | mean fold AUC 0.9737 | 14.8 min
+=== resnet50_orig224: OOF AUC 0.9714 | acc 0.9045 | sens 0.882 | spec 0.932 | mean fold AUC 0.9731 | 17.0 min
+=== swin_tiny_orig224: OOF AUC 0.9681 | acc 0.9287 | sens 0.917 | spec 0.943 | mean fold AUC 0.9681 | 23.7 min
+=== effnetv2_s_orig224: OOF AUC 0.9722 | acc 0.9210 | sens 0.915 | spec 0.929 | mean fold AUC 0.9728 | 16.1 min

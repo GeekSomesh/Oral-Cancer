@@ -1,0 +1,6 @@
+                                    test subset   n  cancer  AUC trained on all data  AUC trained on brief datasets only  difference 95% CI of difference  bootstrap P(diff <= 0)
+                                all test photos 638     148                   0.9668                              0.8989      0.0680     [+0.047, +0.092]                  0.0000
+photos from the brief datasets (zaidpy, shivam) 189      80                   0.9725                              0.9798     -0.0073     [-0.027, +0.010]                  0.7975
+            photos only in the clinical sources 449      68                   0.9615                              0.8740      0.0875     [+0.052, +0.127]                  0.0000
+
+Same architecture and training recipe; 'convnext_tiny_full224' was trained on the full multi-source dev split, 'convnext_tiny_brief224' only on its photos that come from the two datasets of the project brief. Both are the mean logit of their 5 fold models on the same held-out test photos (horizontal-flip TTA).

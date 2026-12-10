@@ -1,0 +1,23 @@
+image,indicator,reason,oral_similarity
+astronaut,AMBER,not_an_oral_cavity_image,0.1693
+chelsea,AMBER,not_an_oral_cavity_image,0.133
+coffee,AMBER,not_an_oral_cavity_image,0.1826
+rocket,AMBER,not_an_oral_cavity_image,0.1018
+retina,AMBER,not_an_oral_cavity_image,0.2371
+immunohistochemistry,AMBER,not_an_oral_cavity_image,0.278
+hubble_deep_field,AMBER,poor_image_quality,0.1788
+camera,AMBER,poor_image_quality,0.096
+page,AMBER,poor_image_quality,0.1118
+text,AMBER,poor_image_quality,0.1794
+coins,AMBER,poor_image_quality,0.1416
+moon,AMBER,poor_image_quality,0.2054
+brick,AMBER,poor_image_quality,0.0449
+grass,AMBER,poor_image_quality,0.1266
+gravel,AMBER,poor_image_quality,0.1465
+cell,AMBER,poor_image_quality,0.2132
+horse,AMBER,poor_image_quality,0.0606
+logo,AMBER,not_an_oral_cavity_image,0.2775
+colorwheel,AMBER,poor_image_quality,0.0951
+microaneurysms,AMBER,poor_image_quality,0.158
+random noise,AMBER,not_an_oral_cavity_image,0.0739
+flat skin-tone,AMBER,poor_image_quality,0.0778

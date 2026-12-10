@@ -1,0 +1,424 @@
+{
+  "n_test": 638,
+  "models": [
+    "convnext_tiny_full224e10",
+    "effnetv2_s_full224",
+    "convnext_tiny_full384"
+  ],
+  "thresholds": {
+    "t_green": 0.05220349698381552,
+    "t_red": 0.41782514482492417
+  },
+  "score_level": {
+    "roc_auc": 0.9765030336458908,
+    "roc_auc_ci": [
+      0.9660229936569222,
+      0.9855351971869829
+    ],
+    "pr_auc": 0.9352730455650836,
+    "pr_auc_ci": [
+      0.9080520803228411,
+      0.9600574174232039
+    ],
+    "brier": 0.05330035760188088,
+    "ece": 0.034019905956112845,
+    "prevalence": 0.23197492163009403,
+    "at_0_5": {
+      "threshold": 0.5,
+      "accuracy": 0.9263322884012539,
+      "sensitivity": 0.7635135135135135,
+      "specificity": 0.9755102040816327,
+      "precision_ppv": 0.904,
+      "npv": 0.9317738791423001,
+      "f1": 0.8278388278388278,
+      "balanced_accuracy": 0.8695118587975731,
+      "mcc": 0.7859113940086752,
+      "tp": 113,
+      "fp": 12,
+      "tn": 478,
+      "fn": 35,
+      "sensitivity_ci": [
+        0.6959459459459459,
+        0.831081081081081
+      ],
+      "specificity_ci": [
+        0.9612244897959183,
+        0.9877551020408163
+      ]
+    },
+    "at_t_red": {
+      "threshold": 0.41782514482492417,
+      "accuracy": 0.9310344827586207,
+      "sensitivity": 0.7972972972972973,
+      "specificity": 0.9714285714285714,
+      "precision_ppv": 0.8939393939393939,
+      "npv": 0.9407114624505929,
+      "f1": 0.8428571428571429,
+      "balanced_accuracy": 0.8843629343629343,
+      "mcc": 0.8010104273111449,
+      "tp": 118,
+      "fp": 14,
+      "tn": 476,
+      "fn": 30,
+      "sensitivity_ci": [
+        0.7297297297297297,
+        0.8648648648648649
+      ],
+      "specificity_ci": [
+        0.9551020408163265,
+        0.9857142857142858
+      ]
+    },
+    "at_t_green": {
+      "threshold": 0.05220349698381552,
+      "accuracy": 0.85423197492163,
+      "sensitivity": 0.972972972972973,
+      "specificity": 0.8183673469387756,
+      "precision_ppv": 0.6180257510729614,
+      "npv": 0.9901234567901235,
+      "f1": 0.7559055118110236,
+      "balanced_accuracy": 0.8956701599558743,
+      "mcc": 0.6937240003808791,
+      "tp": 144,
+      "fp": 89,
+      "tn": 401,
+      "fn": 4,
+      "sensitivity_ci": [
+        0.9459459459459459,
+        0.9932432432432432
+      ],
+      "specificity_ci": [
+        0.7836734693877551,
+        0.8530612244897959
+      ]
+    }
+  },
+  "per_source": {
+    "chandrashekar": {
+      "n": 60,
+      "n_cancer": 29,
+      "roc_auc": 0.9610678531701891,
+      "roc_auc_ci": [
+        0.9021134593993325,
+        0.9966629588431591
+      ],
+      "threshold": 0.5,
+      "accuracy": 0.8666666666666667,
+      "sensitivity": 0.7586206896551724,
+      "specificity": 0.967741935483871,
+      "precision_ppv": 0.9565217391304348,
+      "npv": 0.8108108108108109,
+      "f1": 0.8461538461538461,
+      "balanced_accuracy": 0.8631813125695217,
+      "mcc": 0.7465665980540245,
+      "tp": 22,
+      "fp": 1,
+      "tn": 30,
+      "fn": 7
+    },
+    "photomoci": {
+      "n": 128,
+      "n_cancer": 40,
+      "roc_auc": 0.9960227272727273,
+      "roc_auc_ci": [
+        0.9886363636363636,
+        1.0
+      ],
+      "threshold": 0.5,
+      "accuracy": 0.96875,
+      "sensitivity": 1.0,
+      "specificity": 0.9545454545454546,
+      "precision_ppv": 0.9090909090909091,
+      "npv": 1.0,
+      "f1": 0.9523809523809523,
+      "balanced_accuracy": 0.9772727272727273,
+      "mcc": 0.9315409787235999,
+      "tp": 40,
+      "fp": 4,
+      "tn": 84,
+      "fn": 0
+    },
+    "shivam": {
+      "n": 17,
+      "n_cancer": 10,
+      "roc_auc": 0.8999999999999999,
+      "roc_auc_ci": [
+        0.7142857142857143,
+        1.0
+      ],
+      "threshold": 0.5,
+      "accuracy": 0.7058823529411765,
+      "sensitivity": 0.7,
+      "specificity": 0.7142857142857143,
+      "precision_ppv": 0.7777777777777778,
+      "npv": 0.625,
+      "f1": 0.7368421052631577,
+      "balanced_accuracy": 0.7071428571428571,
+      "mcc": 0.408491223118783,
+      "tp": 7,
+      "fp": 2,
+      "tn": 5,
+      "fn": 3
+    },
+    "srilanka": {
+      "n": 318,
+      "n_cancer": 27,
+      "roc_auc": 0.9607992872597684,
+      "roc_auc_ci": [
+        0.9337978872343132,
+        0.9812905689194348
+      ],
+      "threshold": 0.5,
+      "accuracy": 0.9371069182389937,
+      "sensitivity": 0.4444444444444444,
+      "specificity": 0.9828178694158075,
+      "precision_ppv": 0.7058823529411765,
+      "npv": 0.9501661129568106,
+      "f1": 0.5454545454545455,
+      "balanced_accuracy": 0.7136311569301259,
+      "mcc": 0.5294381791522431,
+      "tp": 12,
+      "fp": 5,
+      "tn": 286,
+      "fn": 15
+    },
+    "zaidpy_v1": {
+      "n": 59,
+      "n_cancer": 26,
+      "roc_auc": 0.9965034965034965,
+      "roc_auc_ci": [
+        0.9836829836829837,
+        1.0
+      ],
+      "threshold": 0.5,
+      "accuracy": 0.8983050847457628,
+      "sensitivity": 0.7692307692307693,
+      "specificity": 1.0,
+      "precision_ppv": 1.0,
+      "npv": 0.8461538461538461,
+      "f1": 0.8695652173913044,
+      "balanced_accuracy": 0.8846153846153846,
+      "mcc": 0.8067760370539627,
+      "tp": 20,
+      "fp": 0,
+      "tn": 33,
+      "fn": 6
+    },
+    "zaidpy_v2": {
+      "n": 56,
+      "n_cancer": 16,
+      "roc_auc": 0.984375,
+      "roc_auc_ci": [
+        0.953125,
+        1.0
+      ],
+      "threshold": 0.5,
+      "accuracy": 0.9285714285714286,
+      "sensitivity": 0.75,
+      "specificity": 1.0,
+      "precision_ppv": 1.0,
+      "npv": 0.9090909090909091,
+      "f1": 0.8571428571428571,
+      "balanced_accuracy": 0.875,
+      "mcc": 0.8257228238447705,
+      "tp": 12,
+      "fp": 0,
+      "tn": 40,
+      "fn": 4
+    }
+  },
+  "triage_all_test_images": {
+    "n": 638,
+    "n_cancer": 148,
+    "n_non_cancer": 490,
+    "cancer_flagged_red": 0.7837837837837838,
+    "cancer_not_green": 0.972972972972973,
+    "cancer_missed_green": 0.02702702702702703,
+    "non_cancer_green": 0.7979591836734694,
+    "non_cancer_red": 0.024489795918367346,
+    "red_ppv": 0.90625,
+    "green_npv": 0.9898734177215189,
+    "amber_rate": 0.18025078369905956,
+    "amber_poor_image": 0.018808777429467086,
+    "amber_not_oral": 0.006269592476489028,
+    "amber_uncertain": 0.15517241379310345
+  },
+  "triage_accepted_images_only": {
+    "n": 622,
+    "n_cancer": 146,
+    "n_non_cancer": 476,
+    "cancer_flagged_red": 0.7945205479452054,
+    "cancer_not_green": 0.9726027397260274,
+    "cancer_missed_green": 0.0273972602739726,
+    "non_cancer_green": 0.8214285714285714,
+    "non_cancer_red": 0.025210084033613446,
+    "red_ppv": 0.90625,
+    "green_npv": 0.9898734177215189,
+    "amber_rate": 0.15916398713826366,
+    "amber_poor_image": 0.0,
+    "amber_not_oral": 0.0,
+    "amber_uncertain": 0.15916398713826366
+  },
+  "triage_by_source": {
+    "chandrashekar": {
+      "n": 60,
+      "n_cancer": 29,
+      "n_non_cancer": 31,
+      "cancer_flagged_red": 0.7931034482758621,
+      "cancer_not_green": 0.9655172413793104,
+      "cancer_missed_green": 0.034482758620689655,
+      "non_cancer_green": 0.8064516129032258,
+      "non_cancer_red": 0.03225806451612903,
+      "red_ppv": 0.9583333333333334,
+      "green_npv": 0.9615384615384616,
+      "amber_rate": 0.16666666666666666,
+      "amber_poor_image": 0.0,
+      "amber_not_oral": 0.0,
+      "amber_uncertain": 0.16666666666666666
+    },
+    "photomoci": {
+      "n": 128,
+      "n_cancer": 40,
+      "n_non_cancer": 88,
+      "cancer_flagged_red": 0.975,
+      "cancer_not_green": 1.0,
+      "cancer_missed_green": 0.0,
+      "non_cancer_green": 0.6136363636363636,
+      "non_cancer_red": 0.045454545454545456,
+      "red_ppv": 0.9069767441860465,
+      "green_npv": 1.0,
+      "amber_rate": 0.2421875,
+      "amber_poor_image": 0.015625,
+      "amber_not_oral": 0.0078125,
+      "amber_uncertain": 0.21875
+    },
+    "shivam": {
+      "n": 17,
+      "n_cancer": 10,
+      "n_non_cancer": 7,
+      "cancer_flagged_red": 0.7,
+      "cancer_not_green": 0.9,
+      "cancer_missed_green": 0.1,
+      "non_cancer_green": 0.7142857142857143,
+      "non_cancer_red": 0.14285714285714285,
+      "red_ppv": 0.875,
+      "green_npv": 0.8333333333333334,
+      "amber_rate": 0.17647058823529413,
+      "amber_poor_image": 0.0,
+      "amber_not_oral": 0.058823529411764705,
+      "amber_uncertain": 0.11764705882352941
+    },
+    "srilanka": {
+      "n": 318,
+      "n_cancer": 27,
+      "n_non_cancer": 291,
+      "cancer_flagged_red": 0.5185185185185185,
+      "cancer_not_green": 0.9259259259259259,
+      "cancer_missed_green": 0.07407407407407407,
+      "non_cancer_green": 0.8591065292096219,
+      "non_cancer_red": 0.020618556701030927,
+      "red_ppv": 0.7,
+      "green_npv": 0.9920634920634921,
+      "amber_rate": 0.14465408805031446,
+      "amber_poor_image": 0.006289308176100629,
+      "amber_not_oral": 0.0031446540880503146,
+      "amber_uncertain": 0.13522012578616352
+    },
+    "zaidpy_v1": {
+      "n": 59,
+      "n_cancer": 26,
+      "n_non_cancer": 33,
+      "cancer_flagged_red": 0.8076923076923077,
+      "cancer_not_green": 1.0,
+      "cancer_missed_green": 0.0,
+      "non_cancer_green": 0.696969696969697,
+      "non_cancer_red": 0.0,
+      "red_ppv": 1.0,
+      "green_npv": 1.0,
+      "amber_rate": 0.2542372881355932,
+      "amber_poor_image": 0.13559322033898305,
+      "amber_not_oral": 0.01694915254237288,
+      "amber_uncertain": 0.1016949152542373
+    },
+    "zaidpy_v2": {
+      "n": 56,
+      "n_cancer": 16,
+      "n_non_cancer": 40,
+      "cancer_flagged_red": 0.75,
+      "cancer_not_green": 1.0,
+      "cancer_missed_green": 0.0,
+      "non_cancer_green": 0.85,
+      "non_cancer_red": 0.0,
+      "red_ppv": 1.0,
+      "green_npv": 1.0,
+      "amber_rate": 0.17857142857142858,
+      "amber_poor_image": 0.0,
+      "amber_not_oral": 0.0,
+      "amber_uncertain": 0.17857142857142858
+    }
+  },
+  "triage_table": {
+    "RED": {
+      "cancer": 116,
+      "non_cancer": 12
+    },
+    "AMBER": {
+      "cancer": 28,
+      "non_cancer": 87
+    },
+    "GREEN": {
+      "cancer": 4,
+      "non_cancer": 391
+    }
+  },
+  "robustness_amber_rate": {
+    "amber": {
+      "grayscale": 1.0,
+      "haze / low contrast": 1.0,
+      "over-exposed": 0.916,
+      "strong blur": 0.984,
+      "tiny thumbnail": 1.0,
+      "under-exposed": 1.0
+    },
+    "amber_quality": {
+      "grayscale": 1.0,
+      "haze / low contrast": 1.0,
+      "over-exposed": 0.888,
+      "strong blur": 0.964,
+      "tiny thumbnail": 1.0,
+      "under-exposed": 1.0
+    }
+  },
+  "robustness_cancer_called_green": {
+    "grayscale": 0.0,
+    "haze / low contrast": 0.0,
+    "over-exposed": 0.0,
+    "strong blur": 0.0,
+    "tiny thumbnail": 0.0,
+    "under-exposed": 0.0
+  },
+  "ood_amber_rate": 1.0,
+  "ood_n": 22,
+  "opmd": {
+    "n": 1406,
+    "GREEN": 0.7339971550497866,
+    "AMBER": 0.20554765291607396,
+    "RED": 0.060455192034139404,
+    "median_score": 0.0363,
+    "reference_median_scores_srilanka_test": {
+      "benign": 0.0364,
+      "healthy": 0.0334,
+      "oral cancer": 0.4437
+    }
+  },
+  "oof_reference": {
+    "n": 2580,
+    "auc": 0.9533927799715634,
+    "red_given_cancer": 0.7831715210355987,
+    "green_given_cancer": 0.04854368932038835,
+    "red_given_noncancer": 0.04994903160040775,
+    "green_given_noncancer": 0.7696228338430173,
+    "amber_rate": 0.17751937984496124
+  },
+  "minutes": 40.0
+}

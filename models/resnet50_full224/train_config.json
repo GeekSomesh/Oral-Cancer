@@ -1,0 +1,21 @@
+{
+  "arch": "resnet50",
+  "img_size": 224,
+  "epochs": 10,
+  "warmup_epochs": 2,
+  "batch_size": 32,
+  "lr": 0.0004,
+  "wd": 0.05,
+  "head_lr_mult": 5.0,
+  "ema_decay": 0.99,
+  "label_smoothing": 0.05,
+  "workers": 4,
+  "eval_every": 5,
+  "folds": "0,1,2,3,4",
+  "tag": "full224",
+  "dataset": "dataset.csv",
+  "balance": "source_label",
+  "max_weight": 4.0,
+  "timm_id": "resnet50.a1_in1k",
+  "name": "resnet50_full224"
+}

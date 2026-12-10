@@ -1,0 +1,33 @@
+{
+  "calibration": {
+    "method": "platt",
+    "a": 0.8384077328661852,
+    "b": -0.07373094379358751
+  },
+  "thresholds": {
+    "t_green": 0.05220349698381552,
+    "t_red": 0.41782514482492417,
+    "target_sensitivity": 0.95,
+    "target_specificity": 0.95
+  },
+  "ood": {
+    "method": "dinov2_knn_cosine",
+    "k": 5,
+    "min_mean_similarity": 0.6696361899375916,
+    "reference": "ood_reference_embeddings.npy",
+    "percentile": 1.0
+  },
+  "oof_summary": {
+    "n": 2580,
+    "auc": 0.9533927799715634,
+    "red_given_cancer": 0.7831715210355987,
+    "green_given_cancer": 0.04854368932038835,
+    "red_given_noncancer": 0.04994903160040775,
+    "green_given_noncancer": 0.7696228338430173,
+    "amber_rate": 0.17751937984496124
+  }
+}
+indicator   AMBER  GREEN  RED
+truth                        
+cancer        104     30  484
+non_cancer    354   1510   98
